@@ -1,0 +1,13 @@
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\bin\Debug\netcoreapp3.1\examen ej 2.exe
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\bin\Debug\netcoreapp3.1\examen ej 2.deps.json
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\bin\Debug\netcoreapp3.1\examen ej 2.runtimeconfig.json
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\bin\Debug\netcoreapp3.1\examen ej 2.runtimeconfig.dev.json
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\bin\Debug\netcoreapp3.1\examen ej 2.dll
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\bin\Debug\netcoreapp3.1\examen ej 2.pdb
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\obj\Debug\netcoreapp3.1\examen ej 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\obj\Debug\netcoreapp3.1\examen ej 2.AssemblyInfoInputs.cache
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\obj\Debug\netcoreapp3.1\examen ej 2.AssemblyInfo.cs
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\obj\Debug\netcoreapp3.1\examen ej 2.csproj.CoreCompileInputs.cache
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\obj\Debug\netcoreapp3.1\examen ej 2.dll
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\obj\Debug\netcoreapp3.1\examen ej 2.pdb
+C:\Users\yesic\OneDrive\Escritorio\Desarrollo\mod  2do parcial\examen ej 2\examen ej 2\obj\Debug\netcoreapp3.1\examen ej 2.genruntimeconfig.cache
